@@ -18,7 +18,7 @@ Para usar MySQL, edite `src/main/resources/application.properties` (instruções
 | /pedidos  | ✔ | ✔ | ✔ | ✔ (opc.) | ✔ |
 
 ## Exemplos de JSON
-Cliente: `{"nome": "SeuNome000000", "clienteDesde": "2026-11-29"}`
+Cliente: `{"nome": "Lucassilva5342487", "clienteDesde": "2026-11-29"}`
 Produto: `{"nome": "Baozi de Carne", "preco": 8.50, "estoque": true}`
 Pedido:  `{"cliente": {"id": 1}, "produto": {"id": 1}, "quantidade": 3}`
 
