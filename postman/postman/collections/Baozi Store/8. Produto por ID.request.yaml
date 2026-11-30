@@ -1,0 +1,6 @@
+$kind: http-request
+url: localhost:8080/produtos/1
+method: GET
+headers:
+  Content-Type: application/json
+order: 8000

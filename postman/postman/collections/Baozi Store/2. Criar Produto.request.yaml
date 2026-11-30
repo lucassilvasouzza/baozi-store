@@ -1,0 +1,14 @@
+$kind: http-request
+url: localhost:8080/produtos
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nome": "Baozi de Carne",
+      "preco": 8.50,
+      "estoque": true
+    }
+order: 2000

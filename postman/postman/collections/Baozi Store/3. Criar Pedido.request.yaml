@@ -1,0 +1,18 @@
+$kind: http-request
+url: localhost:8080/pedidos
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "cliente": {
+        "id": 1
+      },
+      "produto": {
+        "id": 1
+      },
+      "quantidade": 3
+    }
+order: 3000
